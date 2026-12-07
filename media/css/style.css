@@ -1,0 +1,114 @@
+header{
+    display: flex;
+    align-items: center;
+   height: 80px;
+}
+footer{
+    display: flex;
+    justify-content: center;
+   height: 80px;
+}
+form{
+    display: grid;
+    grid-template-columns: max-content;
+    
+}
+
+.nav-header a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    color: black;
+    background-color:lightcoral;
+    height: 40px;
+}
+.logo img{
+    height: 80px;
+}
+.nav-header{
+     margin-left: auto;
+}
+.nav-header ul{
+    list-style-type:none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-end;
+    padding: 0;
+}
+
+.titre {
+    width: 100% ;
+    height: 500px;
+    border-radius: 5px;
+    background-image: url(../image/jet_d_eau.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titre h1{
+    text-shadow: 1px 1px 3px #ffffff;
+}
+
+.description{
+    width: 500px;
+    height: 200px;
+    padding: 15px;
+    margin-left: 35%;
+    background-color: lightcoral;
+}
+.description p{
+    
+    font-family: 'Times New Roman', Times, serif;
+}
+.images ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    border-radius: 5%;
+
+}
+.images img{
+    border-radius: 15px;
+}
+.nav-footer ul{
+      list-style-type: none;
+      display: flex;
+      justify-content:flex-end;
+      flex-direction: row;
+      gap: 20px;
+}
+.nav-footer{
+    display: flex;
+    justify-content: flex-start;
+    margin-left: auto;
+}
+
+.nav-footer a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    background-color: lightcoral;
+}
+.a-propos{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.texte{
+ justify-content: flex-start;
+ width: 50%;
+ height: 250px;
+}
+.image-a-propos{
+    height: 250px;
+    justify-content: flex-end;
+}
+
