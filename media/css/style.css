@@ -8,12 +8,6 @@ footer{
     justify-content: center;
    height: 80px;
 }
-form{
-    display: grid;
-    grid-template-columns: max-content;
-    
-}
-
 .nav-header a{
     text-decoration: none;
     font-family: Arial, Helvetica, sans-serif;
@@ -61,6 +55,7 @@ form{
     padding: 15px;
     margin-left: 35%;
     background-color: lightcoral;
+    margin-top: 20px;
 }
 .description p{
     
@@ -89,6 +84,7 @@ form{
     display: flex;
     justify-content: flex-start;
     margin-left: auto;
+    
 }
 
 .nav-footer a{
@@ -99,16 +95,128 @@ form{
 }
 .a-propos{
    display: flex;
-   justify-content: space-between;
    align-items: center;
+   gap: 40px;
+   width: 100%;
+   max-width: 1200px;
+   margin: auto;
+    
 }
 .texte{
- justify-content: flex-start;
- width: 50%;
- height: 250px;
+ flex: 1;
+text-align: left;
 }
 .image-a-propos{
-    height: 250px;
-    justify-content: flex-end;
+    flex: 1;
+}
+.image-a-propos img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.texte h1{
+    margin-bottom: 60px;
 }
 
+/*@media (max-width: 768px) {
+    .conteneur {
+        flex-direction: column;
+    }
+
+    .texte, .image {
+        width: 100%;
+    }
+}*/
+
+/*.formulaire {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.form div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.form label {
+    width: 130px;
+    text-align: left;
+}
+
+.form input,
+.form textarea {
+    flex: 1;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.form button {
+    align-self: center;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+*/
+
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    background-color: gray;
+}
+ h1 {
+    text-align: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 550px;
+    max-width: 90%;
+    margin: 0 auto;
+    height: 570px;
+    background-color: gray;
+}
+
+.form div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.form label {
+    width: 130px;
+    flex-shrink: 0;
+}
+
+.form input,
+.form textarea {
+    flex: 1;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.form button {
+    align-self: center;
+    padding: 10px 30px;
+}
