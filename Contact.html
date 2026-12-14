@@ -24,20 +24,20 @@
 
         <form class="form">
                 <div>
-                    <label for="nom">Nom:</label>
-                    <input type="text" id="nom" name="nom">
+                    <label for="nom" >Nom:</label>
+                    <input type="text" id="nom" name="nom" required>
                 </div>
                   <div>
-                    <label>Prenom:</label>
-                    <input type="text" id="prenom" name="prenom">
+                    <label for="prenom">Prenom:</label>
+                    <input type="text" id="prenom" name="prenom" required>
                 </div>
                   <div>
-                    <label>Adresse Email:</label>
-                    <input type="text" id="email" name="email">
+                    <label for="email">Adresse Email:</label>
+                    <input type="email" id="email" name="email" required>
                 </div>
                   <div>
-                    <label>Message:</label>
-                    <textarea rows="3"></textarea>
+                    <label for="message">Message:</label>
+                    <textarea rows="3" id="message" required></textarea>
                 </div>
             <button type="submit">Envoyer</button>
         </form>

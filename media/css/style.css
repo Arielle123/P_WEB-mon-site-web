@@ -1,12 +1,26 @@
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+}
+
+main {
+    flex: 1;
+}
 header{
     display: flex;
     align-items: center;
    height: 80px;
+   border-bottom: 5px;
 }
 footer{
     display: flex;
     justify-content: center;
    height: 80px;
+   border-top: 1px;
 }
 .nav-header a{
     text-decoration: none;
@@ -84,7 +98,6 @@ footer{
     display: flex;
     justify-content: flex-start;
     margin-left: auto;
-    
 }
 
 .nav-footer a{
@@ -93,7 +106,8 @@ footer{
     color: black;
     background-color: lightcoral;
 }
-.a-propos{
+.a-propos ,
+.auteur{
    display: flex;
    align-items: center;
    gap: 40px;
@@ -114,10 +128,18 @@ text-align: left;
     height: auto;
     display: block;
 }
-.texte h1{
-    margin-bottom: 60px;
+.image-auteur{
+ flex: 1;
 }
-
+.image-auteur img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.texte-auteur{
+    flex: 1;
+    text-align: right;
+}
 /*@media (max-width: 768px) {
     .conteneur {
         flex-direction: column;
@@ -127,51 +149,6 @@ text-align: left;
         width: 100%;
     }
 }*/
-
-/*.formulaire {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-height: 70vh;
-}
-
-.form {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    width: 100%;
-    max-width: 550px;
-    padding: 30px;
-    box-sizing: border-box;
-}
-
-.form div {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-}
-
-.form label {
-    width: 130px;
-    text-align: left;
-}
-
-.form input,
-.form textarea {
-    flex: 1;
-    padding: 10px;
-    box-sizing: border-box;
-}
-
-.form button {
-    align-self: center;
-    padding: 10px 30px;
-    cursor: pointer;
-}
-*/
-
 .formulaire {
     display: flex;
     flex-direction: column;
@@ -219,4 +196,21 @@ text-align: left;
 .form button {
     align-self: center;
     padding: 10px 30px;
+}
+.site{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.villelausanne{
+    display: flex;
+    align-items: center;
+    gap: 20 px;
+}
+.villelausanne img{
+    width: 350px;
+    height:200px ;
+}
+.villelausanne p{
+   text-align: center;
 }
