@@ -1,0 +1,218 @@
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0;
+}
+
+main {
+    flex: 1;
+}
+header{
+    display: flex;
+    align-items: center;
+   height: 80px;
+   border-bottom: 5px;
+}
+footer{
+    display: flex;
+    justify-content: center;
+   height: 80px;
+   border-top: 1px;
+}
+.nav-header a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    color: black;
+    background-color:lightcoral;
+    height: 40px;
+}
+.logo img{
+    height: 80px;
+}
+.nav-header{
+     margin-left: auto;
+}
+.nav-header ul{
+    list-style-type:none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: flex-end;
+    padding: 0;
+    margin-right: 20px;
+}
+
+.titre {
+    width: 100% ;
+    height: 500px;
+    border-radius: 5px;
+    background-image: url(../image/jet_d_eau.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titre h1{
+    text-shadow: 1px 1px 3px #ffffff;
+}
+
+.description{
+    width: 500px;
+    height: 200px;
+    padding: 15px;
+    margin-left: 35%;
+    background-color: lightcoral;
+    margin-top: 20px;
+}
+.description p{
+    
+    font-family: 'Times New Roman', Times, serif;
+}
+.images ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    border-radius: 5%;
+
+}
+.images img{
+    border-radius: 15px;
+}
+.nav-footer ul{
+      list-style-type: none;
+      display: flex;
+      justify-content:flex-end;
+      flex-direction: row;
+      gap: 20px;
+}
+.nav-footer{
+    display: flex;
+    justify-content: flex-start;
+    margin-left: auto;
+}
+
+.nav-footer a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    background-color: lightcoral;
+}
+.a-propos ,
+.auteur{
+   display: flex;
+   align-items: center;
+   gap: 40px;
+   width: 100%;
+   max-width: 1200px;
+   margin: auto;
+    
+}
+.texte{
+ flex: 1;
+text-align: left;
+}
+.image-a-propos{
+    flex: 1;
+}
+.image-a-propos img{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 100px;
+}
+.image-auteur{
+ flex: 1;
+}
+.image-auteur img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.texte-auteur{
+    flex: 1;
+    text-align: right;
+}
+/*@media (max-width: 768px) {
+    .conteneur {
+        flex-direction: column;
+    }
+
+    .texte, .image {
+        width: 100%;
+    }
+}*/
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    background-color: gray;
+}
+ h1 {
+    text-align: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 550px;
+    max-width: 90%;
+    margin: 0 auto;
+    height: 570px;
+    background-color: gray;
+}
+
+.form div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.form label {
+    width: 130px;
+    flex-shrink: 0;
+}
+
+.form input,
+.form textarea {
+    flex: 1;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.form button {
+    align-self: center;
+    padding: 10px 30px;
+}
+.site{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.villelausanne{
+    display: flex;
+    align-items: center;
+    gap: 20 px;
+}
+.villelausanne img{
+    width: 350px;
+    height:200px ;
+}
+.villelausanne p{
+   text-align: center;
+}
