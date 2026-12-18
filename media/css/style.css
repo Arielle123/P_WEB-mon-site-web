@@ -21,12 +21,15 @@ footer{
     justify-content: center;
    height: 80px;
    border-top: 1px solid;
+<<<<<<< HEAD
 }
 p{
     line-height: 1.8;
 }
 h1{
     text-align: center;
+=======
+>>>>>>> 88fe5cd08c748431e63ecaf38738ee3233ce019b
 }
 .nav-header a{
     text-decoration: none;
@@ -216,9 +219,13 @@ word-spacing: 5px;
     align-self: center;
     padding: 10px 30px;
 }
+<<<<<<< HEAD
 
 /* Conteneur principal */
 .site {
+=======
+.sites{
+>>>>>>> 88fe5cd08c748431e63ecaf38738ee3233ce019b
     display: flex;
     flex-direction: column;
     gap: 30px;
@@ -226,9 +233,13 @@ word-spacing: 5px;
     margin: 30px auto;
     padding: 20px;
 }
+<<<<<<< HEAD
 
 /* Chaque image et son texte */
 .sites {
+=======
+.site{
+>>>>>>> 88fe5cd08c748431e63ecaf38738ee3233ce019b
     display: flex;
     align-items: center;
     gap: 30px;
@@ -236,6 +247,7 @@ word-spacing: 5px;
     padding: 20px;
     border-radius: 10px;
 }
+<<<<<<< HEAD
 
 /* Images */
 .sites img {
@@ -265,3 +277,14 @@ word-spacing: 5px;
         height: 220px;
     }
 }*/
+=======
+.site img{
+    width: 350px;
+    height:200px ;
+    object-fit: cover;
+}
+.site p{
+   text-align: center;
+   flex: 1;
+}
+>>>>>>> 88fe5cd08c748431e63ecaf38738ee3233ce019b
